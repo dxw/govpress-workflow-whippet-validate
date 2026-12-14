@@ -100,7 +100,7 @@ jobs:
           echo "$EOF" >> "$GITHUB_ENV"
       - name: Add the comment
         if: github.event_name == 'pull_request' && env.WHIPPET_DIFF != ''
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: whippet_lock_changes
           message: |
